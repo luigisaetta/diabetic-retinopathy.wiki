@@ -14,6 +14,5 @@ This is the format of train files records:
       `'label': _int64_feature(label) # [0, 4]`
   `}`
 
-where side is 0, 1 (0 = left, 1 = right side)
-label is an integer in [0,1,2,3,4], where each values corresponds to a different class (see Kaggle documentation).
+where side is 0, 1 (0 = left, 1 = right side), label is an integer in [0,1,2,3,4], where each values corresponds to a different class (see Kaggle documentation).
 

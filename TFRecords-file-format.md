@@ -9,8 +9,11 @@ This is the format of train files records:
 
 `feature = {`
       `'image': _bytes_feature(img),`
+
       `'patient_id': _int64_feature(patient_id),`
+
       `'side': _int64_feature(side),       # 0,1, left,right`
+
       `'label': _int64_feature(label) # [0, 4]`
   `}`
 

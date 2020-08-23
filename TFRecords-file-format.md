@@ -31,3 +31,4 @@ label is an integer in [0,1,2,3,4], where each value corresponds to a different 
 
 (see Kaggle documentation).
 
+One example on how to train a model using TFRecord file can be found here: https://keras.io/examples/keras_recipes/tfrecord/

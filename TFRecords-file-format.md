@@ -20,9 +20,13 @@ where side is 0, 1 (0 = left, 1 = right side).
 label is an integer in [0,1,2,3,4], where each value corresponds to a different class 
 
 `0 - No DR`
+
 `1 - Mild`
+
 `2 - Moderate`
+
 `3 - Severe`
+
 `4 - Proliferative DR`
 
 (see Kaggle documentation).

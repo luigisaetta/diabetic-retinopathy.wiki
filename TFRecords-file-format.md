@@ -7,17 +7,17 @@ Test files contain un-labeled images.
 
 This is the format of train files records:
 
-`feature = {`
+``feature = {``
 
-      `'image': _bytes_feature(img),`
+      ``'image': _bytes_feature(img),``
 
-      `'patient_id': _int64_feature(patient_id),`
+      ``'patient_id': _int64_feature(patient_id),``
 
-      `'side': _int64_feature(side),       # 0,1, left,right`
+      ``'side': _int64_feature(side),       # 0,1, left,right``
 
-      `'label': _int64_feature(label) # [0, 4]`
+      ``'label': _int64_feature(label) # [0, 4]``
 
-  `}`
+  ``}``
 
 where side is 0, 1 (0 = left, 1 = right side)
 label is an integer in [0,1,2,3,4], where each values corresponds to a different class (see Kaggle documentation).
